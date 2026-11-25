@@ -10,7 +10,7 @@ SCRIPT_NAME="WTFBro"
 
 TELNETD_URL="${TELNETD_URL:-https://github.com/webosbrew/webos-homebrew-channel/raw/refs/heads/main/services/bin/telnetd}"
 TELNETD_TMP="/tmp/telnetd"
-IPK_URL="${IPK_URL:-https://github.com/webosbrew/webos-homebrew-channel/releases/download/v0.7.3/org.webosbrew.hbchannel_0.7.3_all.ipk}"
+IPK_URL="${IPK_URL:-https://github.com/webosbrew/webos-homebrew-channel/releases/download/v0.8.0/org.webosbrew.hbchannel_0.8.0_all.ipk}"
 IPK_TMP="/tmp/hbchannel.ipk"
 LUNA_FIFO="/tmp/wtfbro-root.fifo"
 
