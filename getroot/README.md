@@ -10,5 +10,10 @@ wtfbro is a a jsbro fork.
 
 it has [workaround](https://discord.com/channels/@me/1514767080061276310/1538171023533416528) for patched jsserver
 
+(i later chnaged to the jsserver parms to a parms that is inspired by slopbro )
+
 (yeah lg tried to patch jserver and that patch isnt fully fixed the issue hence the name and the slogan.)
 
+# License
+
+There are no license on the jsbro/dangbro so they are techually all rights reserved.However if the dev of jsbro/dangbro is cool of me relicensing them then i would license dualbro/wtfbro under AGPLv3.
