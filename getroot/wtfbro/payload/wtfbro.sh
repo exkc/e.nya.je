@@ -397,6 +397,14 @@ devmode_state="$(get_devmode_state)"
 log "Dev Mode app state: ${devmode_state}"
 run_elevation           || { show_final_alert "failure"; exit 1; }
 
+#Starting hbc service so that it would regisier the activty
+#getConfiguration sometime failed
+#it is better to do autostart
+#also since 0.8.0 hbc wont auto regisiter via previewMetadata 
+#so we need to do that here
+
+luna-send -n 1 -f 'luna://org.webosbrew.hbchannel.service/autostart' '{}'
+
 if [ "$devmode_state" = "true" ]; then
     if remove_devmode_app; then
         devmode_state="false"
