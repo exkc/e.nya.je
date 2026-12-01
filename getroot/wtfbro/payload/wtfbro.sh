@@ -403,7 +403,8 @@ run_elevation           || { show_final_alert "failure"; exit 1; }
 #also since 0.8.0 hbc wont auto regisiter via previewMetadata 
 #so we need to do that here
 
-luna-send -n 1 -f 'luna://org.webosbrew.hbchannel.service/autostart' '{}'
+log "Starting HBC service (for auto starting)"
+luna-send -n 1 -f 'luna://org.webosbrew.hbchannel.service/autostart' '{}' >>"$LOGFILE" 2>&1
 
 if [ "$devmode_state" = "true" ]; then
     if remove_devmode_app; then
